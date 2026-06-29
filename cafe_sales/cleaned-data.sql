@@ -2,12 +2,13 @@
 
 -- Duplicate dirty_cafe_sales 
 
-CREATE TABLE dirty_cafe_sales2
+CREATE TABLE cafe_sales_staging
 LIKE dirty_cafe_sales;
 
 SELECT *
-FROM dirty_cafe_sales2;
+FROM cafe_sales_staging;
 
-INSERT INTO dirty_cafe_sales2
+INSERT INTO cafe_sales_staging
 SELECT *
 FROM dirty_cafe_sales;
+
